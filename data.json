@@ -1,0 +1,275 @@
+{
+  "updated": "2026-12-24 19:36 UTC",
+  "stats": {
+    "activator": {
+      "activations": 76,
+      "parks": 56,
+      "qsos": 2707
+    },
+    "attempts": {
+      "activations": 76,
+      "parks": 56,
+      "qsos": 2707
+    },
+    "hunter": {
+      "parks": 88,
+      "qsos": 112
+    },
+    "awards": 19,
+    "endorsements": 44
+  },
+  "recent_activity": {
+    "activations": [
+      {
+        "date": "2026-12-23",
+        "reference": "SE-0412",
+        "park": "Bockaskruv Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 46,
+        "phone": 0,
+        "total": 46
+      },
+      {
+        "date": "2026-12-22",
+        "reference": "SE-0418",
+        "park": "Singelstorps fly Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 29,
+        "phone": 0,
+        "total": 29
+      },
+      {
+        "date": "2026-12-21",
+        "reference": "SE-0507",
+        "park": "Hedasjön Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 24,
+        "phone": 0,
+        "total": 24
+      },
+      {
+        "date": "2026-12-20",
+        "reference": "SE-0382",
+        "park": "Böda backar Natura 2000",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 26,
+        "phone": 0,
+        "total": 26
+      },
+      {
+        "date": "2026-12-20",
+        "reference": "SE-0381",
+        "park": "Böda backar Nature Reserve",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 26,
+        "phone": 0,
+        "total": 26
+      },
+      {
+        "date": "2026-12-17",
+        "reference": "SE-0419",
+        "park": "Skäraskog Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 0,
+        "phone": 30,
+        "total": 30
+      },
+      {
+        "date": "2026-12-15",
+        "reference": "SE-0489",
+        "park": "Krokstorp Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 62,
+        "phone": 0,
+        "total": 62
+      },
+      {
+        "date": "2026-12-12",
+        "reference": "SE-0508",
+        "park": "Hohult Natura 2000",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 57,
+        "phone": 0,
+        "total": 57
+      },
+      {
+        "date": "2026-05-14",
+        "reference": "SE-1999",
+        "park": "Aboda Nature Reserve",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 42,
+        "phone": 0,
+        "total": 42
+      },
+      {
+        "date": "2026-04-26",
+        "reference": "SE-0487",
+        "park": "Storasjöområdet Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 63,
+        "phone": 0,
+        "total": 63
+      },
+      {
+        "date": "2026-04-21",
+        "reference": "SE-0499",
+        "park": "Tiafly Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 23,
+        "phone": 0,
+        "total": 23
+      },
+      {
+        "date": "2026-04-19",
+        "reference": "SE-0506",
+        "park": "Getaryggarna Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 31,
+        "phone": 0,
+        "total": 31
+      },
+      {
+        "date": "2026-04-18",
+        "reference": "SE-0908",
+        "park": "Torne Natura 2000",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 37,
+        "phone": 0,
+        "total": 37
+      },
+      {
+        "date": "2026-04-18",
+        "reference": "SE-0907",
+        "park": "Torne bokskog National Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 37,
+        "phone": 0,
+        "total": 37
+      },
+      {
+        "date": "2026-04-16",
+        "reference": "SE-0889",
+        "park": "Agnäs National Park",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 36,
+        "phone": 0,
+        "total": 36
+      },
+      {
+        "date": "2026-04-16",
+        "reference": "SE-0888",
+        "park": "Agnäs Natura 2000",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 36,
+        "phone": 0,
+        "total": 36
+      },
+      {
+        "date": "2026-04-14",
+        "reference": "SE-0411",
+        "park": "Kärngölsområdet Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 45,
+        "phone": 0,
+        "total": 45
+      },
+      {
+        "date": "2026-04-12",
+        "reference": "SE-0418",
+        "park": "Singelstorps fly Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 34,
+        "phone": 0,
+        "total": 34
+      },
+      {
+        "date": "2025-01-19",
+        "reference": "SE-0392",
+        "park": "Vackerslät Natura 2000",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 69,
+        "phone": 0,
+        "total": 69
+      },
+      {
+        "date": "2025-01-19",
+        "reference": "SE-0391",
+        "park": "Vackerslät Nature Reserve",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 69,
+        "phone": 0,
+        "total": 69
+      },
+      {
+        "date": "2025-01-01",
+        "reference": "SE-0500",
+        "park": "Tikaskruv Nature Reserve",
+        "location": "SE-G",
+        "cw": 0,
+        "data": 34,
+        "phone": 0,
+        "total": 34
+      },
+      {
+        "date": "2024-12-06",
+        "reference": "SE-0113",
+        "park": "Gröngölsmåla Nature Reserve",
+        "location": "SE-K",
+        "cw": 0,
+        "data": 32,
+        "phone": 0,
+        "total": 32
+      },
+      {
+        "date": "2024-10-19",
+        "reference": "SE-0393",
+        "park": "Vickleby ädellövskog Nature Reserve",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 0,
+        "phone": 10,
+        "total": 10
+      },
+      {
+        "date": "2024-10-19",
+        "reference": "SE-0394",
+        "park": "Vickleby ädellövskog Natura 2000",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 0,
+        "phone": 10,
+        "total": 10
+      },
+      {
+        "date": "2024-10-19",
+        "reference": "SE-0396",
+        "park": "Gillsättra Nature Reserve",
+        "location": "SE-H",
+        "cw": 0,
+        "data": 0,
+        "phone": 10,
+        "total": 10
+      }
+    ]
+  }
+}
